@@ -1,0 +1,60 @@
+PASS catalog record count & unique IDs 259
+PASS categories and references {
+  '手持式行動電腦': 75,
+  '條碼掃描器': 34,
+  '條碼標籤印表機': 61,
+  '強固型平板': 3,
+  '商用平板': 7,
+  'RFID 讀取器': 4,
+  'RFID 標籤': 7,
+  '工業無線 AP': 8,
+  '感測量測器': 7,
+  '秤重設備': 7,
+  '自動搬運機器人': 8,
+  '輸送與分揀': 7,
+  'AS/RS 自動倉儲': 7,
+  '軟體方案': 24
+}
+PASS 113 verified reference prices, 146 unknown, pricebook samples removed 113
+PASS new brand record counts 
+PASS contact details verified / examples absent 
+PASS image paths exist 15
+PASS article source-only links 
+PASS keyword Zebra 15
+PASS keyword 斑馬 15
+PASS keyword 鼎翰 21
+PASS keyword 欣技 9
+PASS keyword 精聯 15
+PASS keyword 霍尼韋爾 132
+PASS model TC22 1
+PASS model CK71 5
+PASS model TE200 1
+PASS model RK95 1
+PASS actual manufacturer SKU search 
+PASS nonexistent keyword 
+PASS brand & category jointly applied 
+PASS unknown boolean not false 
+PASS unknown numeric not zero 
+PASS unknown price excluded from numeric filter 
+PASS MSRP filter and source isolation 
+PASS strict spec all matched vs fuzzy [ 32, 75 ]
+PASS scenario 我要幫倉庫用行動裝置做盤點，現在都沒 warehouse / 3 hardware / 3 software
+PASS scenario 門市需要掃條碼收銀，也要印價標，還要 retail / 2 hardware / 2 software
+PASS scenario 產線要追蹤工單，環境粉塵很多，要接  manufacturing / 3 hardware / 2 software
+PASS unrecognized scenario 
+PASS inquiry blank title 
+PASS inquiry blank company 
+PASS inquiry no contact 
+PASS inquiry bad email 
+PASS inquiry bad phone 
+PASS inquiry alpha phone 
+PASS inquiry valid email 
+PASS inquiry valid phone 
+PASS inquiry text includes product and filter 
+PASS every product detail builds intended h1, price, links 259
+PASS MSRP details link actual SKU source 
+PASS invalid detail returns site 404 component 
+PASS direct inquiry adds current item and opens list 
+PASS routes and responsive CSS rules 
+PASS project quotation type and quantity included 
+SUMMARY {"passed":44,"failed":0}
